@@ -1,0 +1,1 @@
+Arogya-AI is a hybrid intelligent healthcare system that integrates machine learning and large language models with Ayurvedic principles to provide personalized health assessment, symptom interpretation, and preventive wellness recommendations. The system bridges traditional knowledge and modern AI to enable accessible, explainable, and user-centric healthcare solutions.
